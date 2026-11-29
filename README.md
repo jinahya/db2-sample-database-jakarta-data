@@ -5,14 +5,14 @@ Jakarta Data repositories over the Jakarta Persistence mappings of
 `SAMPLE` database.
 
 A scaffold so far: the build, on the Jakarta EE BOM and Hibernate's platform BOM through
-[`jakarta-persistence-applied-book-data-projects`](https://github.com/jinahya/jakarta-persistence-applied-book-data-projects), with
+[`jakarta-persistence-applied-book-projects-data`](https://github.com/jinahya/jakarta-persistence-applied-book-projects-data), with
 no entity or repository yet. As in the sibling `postgresql-demodb-jakarta-data`, upstream publishes mapped
 superclasses and converters, not entities, so the entities are to be this project's own, extending those
 superclasses, and `hibernate-processor` is to implement the `@Repository` interfaces.
 
 ## Building
 
-The parent is `../pom.xml`, the `pom.xml` of `jakarta-persistence-applied-book-data-projects`. Upstream is a local
+The parent is `../pom.xml`, the `pom.xml` of `jakarta-persistence-applied-book-projects-data`. Upstream is a local
 SNAPSHOT, of `jakarta-persistence-applied-book-projects`; install it first:
 
 ```shell
