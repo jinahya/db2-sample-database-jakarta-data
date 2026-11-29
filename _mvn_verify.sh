@@ -4,7 +4,7 @@
 #
 # The ITs talk to a real Db2 at localhost:50000/SAMPLE, which upstream owns; bring it up with
 #
-#     cd ../../db2-sample-database-persistence && docker compose up -d
+#     cd ../../projects/db2-sample-database-persistence && docker compose up -d
 #
 # first; otherwise they fail on the connection rather than on a query.
 #

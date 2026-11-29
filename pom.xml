@@ -4,9 +4,8 @@
 
   <parent>
     <groupId>io.github.jinahya</groupId>
-    <artifactId>jakarta-persistence-applied-data-parent</artifactId>
+    <artifactId>jakarta-persistence-applied-book-data-projects</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <relativePath />
   </parent>
 
   <!--
@@ -51,7 +50,7 @@
       <!--
         The platform: the Jakarta EE BOM resolves every jakarta.* API, Hibernate's platform BOM everything
         org.hibernate.orm and what it brings. The platform does not manage the libraries, so the entries after the
-        imports do, at the versions of jakarta-persistence-applied-data-parent's properties.
+        imports do, at the versions of jakarta-persistence-applied-book-data-projects's properties.
         -->
       <dependency>
         <groupId>jakarta.platform</groupId>
