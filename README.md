@@ -15,7 +15,7 @@ superclasses, and `hibernate-processor` is to implement the `@Repository` interf
 Upstream and the parent are local SNAPSHOTs; install them first:
 
 ```shell
-(cd ../../jakarta-persistence-applied-data-parent && ./mvnw install)
+(cd ../jakarta-persistence-applied-data-parent && ./mvnw install)
 (cd ../../db2-sample-database-persistence && ./mvnw -DskipTests install)
 ./_mvn_test.sh                # unit tests, no database
 ./_mvn_verify.sh              # and the integration tests, against Db2 at localhost:50000/SAMPLE
